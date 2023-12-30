@@ -11,7 +11,7 @@ Method: `org.gtk.Actions.Activate`
 
 ## List avaliable actions
 
-with [`dbus-send`](https://dbus.freedesktop.org/doc/dbus-send.1.html):
+with [`gdbus`](https://wiki.gnome.org/Projects/GLib/GDBus/Version2):
 
 ```bash
 gdbus all -e \
