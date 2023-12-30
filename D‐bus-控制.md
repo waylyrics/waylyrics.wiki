@@ -33,7 +33,7 @@ gdbus call -e \
 -----|-----|-----
 refetch-lyric| 试图重新获取歌词，忽略缓存 | 无
 reload-theme | 从磁盘重载主题（在已加载的主题路径中） | 无
-connect | 连接到指定的 mpris 播放器 | 身份验证：字符串
+connect | 连接到指定的 mpris 播放器 | identify: string
 disconnect | 从当前播放器断开连接 | 无
 search-lyric | 弹出用于当前歌曲的搜索框 | 无
 remove-lyric | 移除当前歌曲的歌词并写入缓存（如果启用） <br> 如果你想再次下载歌词，请使用 `refetch-lyric` | 无
