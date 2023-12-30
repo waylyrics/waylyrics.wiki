@@ -1,4 +1,4 @@
-waylyrics used GAction for it's button implemention,
+waylyrics uses GAction for it's button implemention,
 and `GAction`s are shortcuts to G-Dbus method Interface
 
 ## D-Bus Interface
