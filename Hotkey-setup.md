@@ -1,13 +1,13 @@
 waylyrics used GAction for it's button implemention,
 and `GAction`s are shortcuts to G-Dbus method Interface
 
-For calls until additional tip:
+## D-Bus Interface
 
 Dest: `io.poly000.waylyrics` (APP_ID for waylyrics)
 Object Path: `/io/poly000/waylyrics`
 Method: `org.gtk.Actions.Activate`
 
-To list avaliable actions:
+## List avaliable actions
 
 ```bash
 dbus-send --session \
@@ -18,7 +18,7 @@ dbus-send --session \
   org.gtk.Actions.List 
 ```
 
-To send command:
+## Send command
 
 ```bash
 gdbus all -e \
@@ -27,6 +27,8 @@ gdbus all -e \
   -m org.gtk.Actions.Activate \
   action_name [args..] {}
 ```
+
+## Commands
 
 Command | Desc | arguments
 --------|--------|-------
