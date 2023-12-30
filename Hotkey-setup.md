@@ -22,7 +22,7 @@ dbus-send --session \
 
 ## Send command
 
-With gdbus:
+with gdbus:
 
 ```bash
 gdbus all -e \
