@@ -4,7 +4,9 @@ and `GAction`s are shortcuts to G-Dbus method Interface
 ## D-Bus Interface
 
 Dest: `io.poly000.waylyrics` (APP_ID for waylyrics)
+
 Object Path: `/io/poly000/waylyrics`
+
 Method: `org.gtk.Actions.Activate`
 
 ## List avaliable actions
