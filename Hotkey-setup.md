@@ -31,4 +31,4 @@ reload-theme | reload theme from disk (in the loaded theme path) | none
 connect | connect to specified mpris player | identify: string
 disconnect | disconnect from cuurent player | none
 search-lyric | pop a searchbox for current song | none
-remove-lyric | remove lyric for current song and write to cache (if enabled) <br> use `refetch-lyric` if you want to download lyric again
+remove-lyric | remove lyric for current song and write to cache (if enabled) <br> use `refetch-lyric` if you want to download lyric again | none
