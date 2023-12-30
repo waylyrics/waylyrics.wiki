@@ -1,19 +1,23 @@
-waylyrics 使用 GAction 进行其按钮实现，而 `GAction` 是用作 G-Dbus 方法接口的快捷方式
+waylyrics 使用 GAction 实现其按钮功能，且 `GAction` 是对 G-Dbus 方法接口的快捷方式 
 
 ## D-Bus 接口
+
 目标： `io.poly000.waylyrics`  (waylyrics的APP_ID)
 
-对象路径： `/io/poly000/waylyrics`
+对象路径：
+- 应用程序(A): `/io/poly000/waylyrics`
+- 主窗口(W)： `/io/poly000/waylyrics/window/1`
 
 方法： `org.gtk.Actions.Activate`
 
 ## 列出可用的操作
+
 使用 [`gdbus`](https://wiki.gnome.org/Projects/GLib/GDBus/Version2):
 
 ```bash
-gdbus all -e \
+gdbus call -e \
   -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -o /io/poly000/waylyrics[/window/1] \
   -m org.gtk.Actions.List
 ```
 
@@ -22,21 +26,23 @@ gdbus all -e \
 ```bash
 gdbus call -e \
   -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -o /io/poly000/waylyrics[/window/1] \
   -m org.gtk.Actions.Activate \
   动作名称 [参数..] {}
 ```
 
 ## 命令
 
-命令 | 说明 | 参数
------|-----|-----
-refetch-lyric| 试图重新获取歌词，忽略缓存 | 无
-reload-theme | 从磁盘重载主题（在已加载的主题路径中） | 无
-connect | 连接到指定的 mpris 播放器 | identify: string
-disconnect | 从当前播放器断开连接 | 无
-search-lyric | 弹出用于当前歌曲的搜索框 | 无
-remove-lyric | 移除当前歌曲的歌词并写入缓存（如果启用） <br> 如果你想再次下载歌词，请使用 `refetch-lyric` | 无
+目标 | 命令 | 说明 | 参数
+----|-----|-----|-----
+A | refetch-lyric| 尝试重新获取歌词，忽略缓存 | 无
+A | reload-theme | 从磁盘重新加载主题（在已加载的主题路径中） | 无
+A | connect | 连接到指定的 mpris 播放器 | `identify: string`
+A | disconnect | 断开与当前播放器的连接 | 无
+A | search-lyric | 弹出用于当前歌曲的搜索框 | 无
+A | remove-lyric | 移除当前歌曲的歌词并写入缓存(如果已启用) <br> 如果你想再次下载歌词，请使用 `refetch-lyric` | 无
+W | switch-passthrough | 是否允许鼠标点击穿过 waylyrics | 无
+W | switch-decoration | 是否展示 GTK+ CSD 对于 waylyrics 的装饰 | 无
 
 ## 示例
 
@@ -58,4 +64,14 @@ gdbus call -e \
   -o /io/poly000/waylyrics \
   -m org.gtk.Actions.Activate \
   "reload-theme" [] {}
+```
+
+### 显示/隐藏 GTK+ 边框
+
+```bash
+gdbus call -e \
+  -d io.poly000.waylyrics \
+  -o /io/poly000/waylyrics/window/1 \
+  -m org.gtk.Actions.Activate \
+  "switch-decoration" [] {}
 ```
