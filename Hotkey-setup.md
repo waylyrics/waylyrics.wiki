@@ -21,7 +21,11 @@ dbus-send --session \
 To send command:
 
 ```bash
-gdbus all -e -d io.poly000.waylyrics -o /io/poly000/waylyrics -m org.gtk.Actions.Activate action_name [args..] {}
+gdbus all -e \
+  -d io.poly000.waylyrics \
+  -o /io/poly000/waylyrics \
+  -m org.gtk.Actions.Activate \
+  action_name [args..] {}
 ```
 
 Command | Desc | arguments
