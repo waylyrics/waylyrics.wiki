@@ -22,12 +22,22 @@ dbus-send --session \
 
 ## Send command
 
+With gdbus:
+
 ```bash
 gdbus all -e \
   -d io.poly000.waylyrics \
   -o /io/poly000/waylyrics \
   -m org.gtk.Actions.Activate \
   action_name [args..] {}
+```
+
+with qdbus:
+
+```bash
+qdbus io.poly000.waylyrics \
+  /io/poly000/waylyrics \
+  org.gtk.Actions.List
 ```
 
 ## Commands
