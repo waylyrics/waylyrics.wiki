@@ -39,7 +39,7 @@ Dst | Command | Description | arguments
 A | refetch-lyric| try refetch lyric, ignoring cache | none
 A | reload-theme | reload theme from disk (in the loaded theme path) | none
 A | connect | connect to specified mpris player | `identify: string`
-A | disconnect | disconnect from cuurent player | none
+A | disconnect | disconnect from current player | none
 A | search-lyric | pop a searchbox for current song | none
 A | remove-lyric | remove lyric for current song and write to cache (if enabled) <br> use `refetch-lyric` if you want to download lyric again | none
 W | switch-passthrough | whether to allow mouse click through waylyrics | none
