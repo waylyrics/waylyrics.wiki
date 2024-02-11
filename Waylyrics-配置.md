@@ -1,4 +1,4 @@
-```rust
+```toml
 # waylyrics从播放器更新播放位置/元数据的间隔
 player_sync_interval = "2s"
 
