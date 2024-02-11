@@ -1,0 +1,1 @@
+Check our [documentation](https://waylyrics.github.io/waylyrics/waylyrics/config/struct.Config.html).
