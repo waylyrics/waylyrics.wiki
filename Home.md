@@ -2,5 +2,5 @@ Welcome to the waylyrics wiki!
 
 欢迎访问 waylyrics wiki！
 
-- [Configure Lyric Sources](../Configure-Lyric-Source)
-- [D-Bus control](../DBus-control)
+- [歌词提器配置](../歌词提供器配置) | [Configure Lyric Sources](../Configure-Lyric-Source)
+- [D-Bus 控制](../DBus-控制) | [D-Bus control](../DBus-control)
