@@ -7,7 +7,7 @@ player_sync_interval = "2s"
 type = "center"
 
 # waylyrics刷新歌词标签的间隔
-lyric_update_interval = "10ms"
+lyric_update_interval = "20ms"
 
 # waylyrics使用权重匹配歌词。
 # 如果`(length-lyric_len).abs() <= length_toleration`
