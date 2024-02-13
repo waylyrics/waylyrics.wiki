@@ -48,6 +48,6 @@ switch_passthrough = "<Alt>p"
 # 可用选项：网易云音乐, QQ音乐
 lyric_search_source = ["网易云音乐", ]
 
-# 歌词显示模式。可用选项：show_both, prefer_translation, origin
+# 歌词显示模式。可用选项：show_both, prefer_translation, origin, show_both_rev
 lyric_display_mode = "show_both"
 ```
