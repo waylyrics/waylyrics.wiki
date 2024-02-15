@@ -76,3 +76,13 @@ gdbus call -e \
   -m org.gtk.Actions.Activate \
   "switch-decoration" [] {}
 ```
+
+### connect to `feeluown`
+
+```bash
+gdbus call -e \
+  -d io.poly000.waylyrics \
+  -o /io/poly000/waylyrics \
+  -m org.gtk.Actions.Activate \
+  "connect" "[<string 'feeluown'>]" {}
+```
