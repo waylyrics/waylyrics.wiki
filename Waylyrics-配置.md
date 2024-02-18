@@ -20,9 +20,6 @@ cache_lyrics = true
 # 是否允许鼠标点击穿透
 click_pass_through = true
 
-# 当标签为空时是否将“visible”设置为“false”
-hide_label_on_empty_text = true
-
 # 主题文件 `<name>.css`
 theme = "default"
 
