@@ -44,6 +44,7 @@ A | search-lyric | pop a searchbox for current song | none
 A | remove-lyric | remove lyric for current song and write to cache (if enabled) <br> use `refetch-lyric` if you want to download lyric again | none
 W | switch-passthrough | whether to allow mouse click through waylyrics | none
 W | switch-decoration | whether to show GTK+ CSD for waylyrics | none
+W | set-display-mode | set lyric display mode | `mode: string`
 
 ## Examples
 
