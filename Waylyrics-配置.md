@@ -2,9 +2,9 @@
 # waylyrics从播放器更新播放位置/元数据的间隔
 player_sync_interval = "2s"
 
-# 两个歌词标签对齐的方式。可能的值：center, start, end, fill
+# 两个歌词标签对齐的方式。可能的值：Center, Start, End, Fill
 [lyric-align]
-type = "center"
+type = "Center"
 
 # waylyrics刷新歌词标签的间隔
 lyric_update_interval = "20ms"
