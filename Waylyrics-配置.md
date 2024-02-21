@@ -10,7 +10,7 @@ lyric_update_interval = "20ms"
 # waylyrics将其权重设置为0，标记为最佳选择
 length_toleration = "2s"
 
-# 是否缓存歌词。注意：持久化歌词偏移量取决于此
+# 是否缓存歌词。注意：持久化歌词偏移量依赖缓存文件
 cache_lyrics = true
 
 # 是否允许鼠标点击穿透
