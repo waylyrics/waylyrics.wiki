@@ -44,6 +44,7 @@ A | remove-lyric | 移除当前歌曲的歌词并写入缓存(如果已启用) <
 W | switch-passthrough | 是否允许鼠标点击穿过 waylyrics | 无
 W | switch-decoration | 是否展示 GTK+ CSD 对于 waylyrics 的装饰 | 无
 W | set-display-mode | 切换歌词显示模式 | `mode: string`
+W | set-lyric-align | 切换歌词对齐方式 | `mode: string`
 
 ## 示例
 
