@@ -45,6 +45,7 @@ A | remove-lyric | remove lyric for current song and write to cache (if enabled)
 W | switch-passthrough | whether to allow mouse click through waylyrics | none
 W | switch-decoration | whether to show GTK+ CSD for waylyrics | none
 W | set-display-mode | set lyric display mode | `mode: string`
+W | set-lyric-align | set lyric align mode | `mode: string`
 
 ## Examples
 
