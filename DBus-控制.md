@@ -2,11 +2,11 @@ waylyrics 使用 GAction 实现其按钮功能，且 `GAction` 是对 G-Dbus 方
 
 ## D-Bus 接口
 
-目标： `io.poly000.waylyrics`  (waylyrics的APP_ID)
+目标： `io.github.waylyrics.Waylyrics`  (waylyrics的APP_ID)
 
 对象路径：
-- 应用程序(A): `/io/poly000/waylyrics`
-- 主窗口(W)： `/io/poly000/waylyrics/window/1`
+- 应用程序(A): `/io/github/waylyrics/Waylyrics`
+- 主窗口(W)： `/io/github/waylyrics/Waylyrics/window/1`
 
 方法： `org.gtk.Actions.Activate`
 
@@ -16,8 +16,8 @@ waylyrics 使用 GAction 实现其按钮功能，且 `GAction` 是对 G-Dbus 方
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics[/window/1] \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics[/window/1] \
   -m org.gtk.Actions.List
 ```
 
@@ -25,8 +25,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics[/window/1] \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics[/window/1] \
   -m org.gtk.Actions.Activate \
   动作名称 [参数..] {}
 ```
@@ -52,8 +52,8 @@ W | set-lyric-align | 切换歌词对齐方式 | `mode: string`
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics \
   -m org.gtk.Actions.Activate \
   "search-lyric" [] {}
 ```
@@ -62,8 +62,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics \
   -m org.gtk.Actions.Activate \
   "reload-theme" [] {}
 ```
@@ -72,8 +72,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics/window/1 \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics/window/1 \
   -m org.gtk.Actions.Activate \
   "switch-decoration" [] {}
 ```
@@ -82,8 +82,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics \
   -m org.gtk.Actions.Activate \
   "connect" "[<string 'feeluown'>]" {}
 ```
