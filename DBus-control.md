@@ -3,11 +3,11 @@ and `GAction`s are shortcuts to G-Dbus method Interface
 
 ## D-Bus Interface
 
-Dest: `io.poly000.waylyrics` (APP_ID for waylyrics)
+Dest: `io.github.waylyrics.Waylyrics` (APP_ID for waylyrics)
 
 Object Path:
-- application(A): `/io/poly000/waylyrics`
-- main window(W): `/io/poly000/waylyrics/window/1`
+- application(A): `/io/github/waylyrics/Waylyrics`
+- main window(W): `/io/github/waylyrics/Waylyrics/window/1`
 
 Method: `org.gtk.Actions.Activate`
 
@@ -17,8 +17,8 @@ with [`gdbus`](https://wiki.gnome.org/Projects/GLib/GDBus/Version2):
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics[/window/1] \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics[/window/1] \
   -m org.gtk.Actions.List
 ```
 
@@ -26,8 +26,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics[/window/1] \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics[/window/1] \
   -m org.gtk.Actions.Activate \
   action_name [args..] {}
 ```
@@ -53,8 +53,8 @@ W | set-lyric-align | set lyric align mode | `mode: string`
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics \
   -m org.gtk.Actions.Activate \
   "search-lyric" [] {}
 ```
@@ -63,8 +63,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics \
   -m org.gtk.Actions.Activate \
   "reload-theme" [] {}
 ```
@@ -73,8 +73,8 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics/window/1 \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics/window/1 \
   -m org.gtk.Actions.Activate \
   "switch-decoration" [] {}
 ```
@@ -83,8 +83,9 @@ gdbus call -e \
 
 ```bash
 gdbus call -e \
-  -d io.poly000.waylyrics \
-  -o /io/poly000/waylyrics \
+  -d io.github.waylyrics.Waylyrics \
+  -o /io/github/waylyrics/Waylyrics \
   -m org.gtk.Actions.Activate \
   "connect" "[<string 'feeluown'>]" {}
 ```
+
