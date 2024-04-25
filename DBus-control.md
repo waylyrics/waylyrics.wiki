@@ -37,6 +37,7 @@ gdbus call -e \
 Dst | Command | Description | arguments
 ----|--------|--------|-------
 A | refetch-lyric| try refetch lyric, ignoring cache | none
+A | reload-lyric| try refetch lyric, not ignoring cache | none
 A | reload-theme | reload theme from disk (in the loaded theme path) | none
 A | connect | connect to specified mpris player | `identify: string`
 A | disconnect | disconnect from current player | none
