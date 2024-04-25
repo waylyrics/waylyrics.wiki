@@ -3,7 +3,7 @@ Interface: `io.github.waylyrics.Waylyrics`
 
 ## NewLyricCache
 
-Return type: (VARIANT:s,)
+- Return type: `(VARIANT:s,)`
 
 Emitted on lyric cache updating
 
