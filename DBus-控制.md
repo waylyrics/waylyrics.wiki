@@ -36,6 +36,7 @@ gdbus call -e \
 目标 | 命令 | 说明 | 参数
 ----|-----|-----|-----
 A | refetch-lyric| 尝试重新获取歌词，忽略缓存 | 无
+A | reload-lyric| 尝试重新获取歌词，优先使用缓存 | 无
 A | reload-theme | 从磁盘重新加载主题（在已加载的主题路径中） | 无
 A | connect | 连接到指定的 mpris 播放器 | `identify: string`
 A | disconnect | 断开与当前播放器的连接 | 无
