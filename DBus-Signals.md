@@ -1,4 +1,5 @@
 Object Path: `/io/github/waylyrics/Waylyrics`
+
 Interface: `io.github.waylyrics.Waylyrics`
 
 ## NewLyricCache
