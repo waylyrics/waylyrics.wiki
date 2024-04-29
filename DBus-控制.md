@@ -42,6 +42,8 @@ A | connect | 连接到指定的 mpris 播放器 | `identify: string`
 A | disconnect | 断开与当前播放器的连接 | 无
 A | search-lyric | 弹出用于当前歌曲的搜索框 | 无
 A | remove-lyric | 移除当前歌曲的歌词并写入缓存(如果已启用) <br> 如果你想再次下载歌词，请使用 `refetch-lyric` | 无
+A | import-original-lyric | 导入本地的原歌词文件 | none
+A | import-traslated-lyric | 导入本地翻译歌词文件 | none
 W | switch-passthrough | 是否允许鼠标点击穿过 waylyrics | 无
 W | switch-decoration | 是否展示 GTK+ CSD 对于 waylyrics 的装饰 | 无
 W | set-display-mode | 切换歌词显示模式 | `mode: string`
