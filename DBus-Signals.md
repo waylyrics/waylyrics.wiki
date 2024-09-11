@@ -10,7 +10,7 @@ Emitted on lyric cache updating
 
 For example you can listen on this signal, to get new lyric path,
 
-then run custom LLM-based translator for lyrics without an `olyric`,
+then run custom LLM-based translator for lyrics without an `tlyric`,
 
 write lyric cache back and call `reload-lyric`
 
