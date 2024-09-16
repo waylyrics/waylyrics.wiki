@@ -43,8 +43,7 @@ A | connect | connect to specified mpris player | `identify: string`
 A | disconnect | disconnect from current player | none
 A | search-lyric | pop a searchbox for current song | none
 A | remove-lyric | remove lyric for current song and write to cache (if enabled) <br> use `refetch-lyric` if you want to download lyric again | none
-A | import-original-lyric | import local original lyric | none
-A | import-traslated-lyric | import local translated lyric | none
+A | import-lyric | import local original lyric | `is_original: string`
 W | switch-passthrough | whether to allow mouse click through waylyrics | none
 W | switch-decoration | whether to show GTK+ CSD for waylyrics | none
 W | set-display-mode | set lyric display mode | `mode: string`
