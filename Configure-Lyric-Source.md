@@ -13,9 +13,3 @@ cookies = "RK=xxxxxxxxxx; ptcz=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 We recommend to use [waylyrics/QQMusicApi](https://github.com/waylyrics/QQMusicApi) because the upstream doesn't handle the undefined errorproperly, which causes the server to crash when requesting lyrics for songs without lyrics.
 
-### Login
-```bash
-cookie=$(pyclip paste)
-curl -X POST -H 'content-type: application/json' -d '{"data":"'"${cookie}"'"}' http://127.0.0.1:3300/user/setCookie
-```
-For more information, refer to the [jsososo/QQMusicApi documentation](https://jsososo.github.io/QQMusicApi/#/?id=%e8%ae%be%e7%bd%ae%e7%94%a8%e6%88%b7cookie).
