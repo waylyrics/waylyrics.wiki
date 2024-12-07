@@ -36,7 +36,8 @@ refetch_lyric = "<Alt><Shift>l"
 switch_passthrough = "<Alt>p"
 
 # QQMusicApi 地址
-# qqmusic_api_base_url = "http://localhost:3300"
+# [qqmusic]
+# api_base_url = "http://localhost:3300"
 
 # 可用选项：网易云音乐, QQ音乐
 lyric_search_source = ["网易云音乐", ]
