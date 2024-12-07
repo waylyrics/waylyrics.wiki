@@ -1,1 +1,1 @@
-Check our [documentation](https://waylyrics.github.io/waylyrics/waylyrics/config/struct.Config.html).
+On each run of waylyrics, waylyrics appends comments of fields to the `config.toml`
