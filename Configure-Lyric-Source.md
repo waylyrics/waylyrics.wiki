@@ -13,3 +13,8 @@ cookies = "RK=xxxxxxxxxx; ptcz=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 We recommend to use [waylyrics/QQMusicApi](https://github.com/waylyrics/QQMusicApi) because the upstream doesn't handle the undefined errorproperly, which causes the server to crash when requesting lyrics for songs without lyrics.
 
+## LRCLib
+
+```toml
+lyric-search-source = ["LRCLib", ]
+```
