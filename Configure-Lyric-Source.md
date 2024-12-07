@@ -9,7 +9,7 @@ lyric-search-source = ["QQ音乐", ]
 # QQMusicApi server address, you need to set the cookies by calling setcookie
 qqmusic-api-base-url = "http://127.0.0.1:3300"
 ```
-We recommend using [waylyrics/QQMusicApi](https://github.com/waylyrics/QQMusicApi) because the upstream hasn't properly handled the undefined error, which causes the server to crash when requesting lyrics for songs without lyrics.
+We recommend to use [waylyrics/QQMusicApi](https://github.com/waylyrics/QQMusicApi) because the upstream hasn't properly handled the undefined error, which causes the server to crash when requesting lyrics for songs without lyrics.
 
 ### Login
 ```bash
