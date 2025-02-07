@@ -7,4 +7,4 @@ Welcome to the waylyrics wiki!
 
 [offset repo](https://github.com/waylyrics/lyric-offset)
 
-For Windows user, consider [PinWin](https://github.com/Bluegrams/PinWin)
+For Windows user, consider [PinWin](https://github.com/Bluegrams/PinWin) to pin waylyrics always-on-top.
