@@ -49,6 +49,7 @@ W | switch-passthrough | whether to allow mouse click through waylyrics | none
 W | switch-decoration | whether to show GTK+ CSD for waylyrics | none
 W | set-display-mode | set lyric display mode | `mode: string`
 W | set-lyric-align | set lyric align mode | `mode: string`
+W | set-label | set specific label | `args: as`, ["above", "some text"] e.g.
 
 ## Examples
 
