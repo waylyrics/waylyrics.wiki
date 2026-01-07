@@ -29,6 +29,9 @@ filter_regexes = []
 # 可用选项：网易云音乐, QQ音乐
 lyric_search_source = ["网易云音乐", ]
 
+# 跳过自动搜索
+skip_auto_search = false
+
 # 聚焦waylyrics时的快捷方式。
 # 对于全局快捷键，请安装`.desktop`文件
 [triggers]
