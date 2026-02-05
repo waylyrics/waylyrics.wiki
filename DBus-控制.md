@@ -90,3 +90,18 @@ gdbus call -e \
   -m org.gtk.Actions.Activate \
   "connect" "[<string 'feeluown'>]" {}
 ```
+
+### 设置上下两个 label 内容
+
+```bash
+gdbus call --session \
+    --dest io.github.waylyrics.Waylyrics \
+    --object-path /io/github/waylyrics/Waylyrics/window/1 \
+    --method org.gtk.Actions.Activate \
+    "set-label" "[<['above','你好，世界']>]" "{}"
+gdbus call --session \
+    --dest io.github.waylyrics.Waylyrics \
+    --object-path /io/github/waylyrics/Waylyrics/window/1 \
+    --method org.gtk.Actions.Activate \
+    "set-label" "[<['below','Hello, world']>]" "{}"
+```
