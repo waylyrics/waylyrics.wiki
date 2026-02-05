@@ -93,3 +93,17 @@ gdbus call -e \
   "connect" "[<string 'feeluown'>]" {}
 ```
 
+### set above/below label
+
+```bash
+gdbus call --session \
+    --dest io.github.waylyrics.Waylyrics \
+    --object-path /io/github/waylyrics/Waylyrics/window/1 \
+    --method org.gtk.Actions.Activate \
+    "set-label" "[<['above','你好，世界']>]" "{}"
+gdbus call --session \
+    --dest io.github.waylyrics.Waylyrics \
+    --object-path /io/github/waylyrics/Waylyrics/window/1 \
+    --method org.gtk.Actions.Activate \
+    "set-label" "[<['below','Hello, world']>]" "{}"
+```
