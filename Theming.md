@@ -1,9 +1,9 @@
 [gtk4-css]: https://docs.gtk.org/gtk4/css-properties.html
 
-GTK+ supports only [a small subset][gtk4-css] of CSS 3
+GTK supports only a [small subset][gtk4-css] of CSS 3.
 
-Enough to write basic themes though, not capable for complex animation.
+This is sufficient for writing basic themes, but it is not capable of handling complex animations.
 
-Waylyrics have numerous theme avaliable as reference, located at `themes/`.
+Waylyrics provides numerous themes as references, located in the `themes/` directory.
 
-Themes may provide a dark theme variant by applying suffix `-dark.css`.
+A theme may optionally provide a dark variant by using the `-dark.css` suffix.
