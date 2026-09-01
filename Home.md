@@ -8,3 +8,9 @@ Welcome to the waylyrics wiki!
 [offset repo](https://github.com/waylyrics/lyric-offset)
 
 For Windows user, consider [PinWin](https://github.com/Bluegrams/PinWin) to pin waylyrics always-on-top.
+
+To generate changelogs:
+
+```bash
+git-cliff -o CHANGELOG.md --tag v0.4.1 --exclude-path CHANGELOG.md Cargo.lock Cargo.toml
+```
